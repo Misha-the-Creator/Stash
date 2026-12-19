@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Stash
+Comment=Transient drop shelf for drag-and-drop
+Exec=stash
+Icon=stash
+Terminal=false
+Categories=Utility;
+Keywords=drag;drop;shelf;files;

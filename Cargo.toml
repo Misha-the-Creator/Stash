@@ -1,0 +1,20 @@
+[package]
+name = "stash"
+version = "0.1.0"
+edition = "2021"
+description = "DropOver-like transient drop shelf for Linux"
+license = "MIT"
+
+[[bin]]
+name = "stash"
+path = "src/main.rs"
+
+[lib]
+name = "stash"
+path = "src/lib.rs"
+
+[dependencies]
+gtk4 = { version = "0.9", features = ["v4_14"] }
+libadwaita = { version = "0.7", features = ["v1_5"] }
+x11rb = "0.13"
+ksni = "0.2"

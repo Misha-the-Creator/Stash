@@ -1,0 +1,10 @@
+Package: stash
+Version: @VERSION@
+Section: utils
+Priority: optional
+Architecture: @ARCH@
+Maintainer: misha <misha@localhost>
+Depends: libgtk-4-1 (>= 4.14), libadwaita-1-0 (>= 1.5)
+Description: Transient drop shelf for Linux
+ Stash — a floating drop shelf for drag-and-drop on Linux. Park files,
+ folders and images on the shelf and drag them out to other applications.

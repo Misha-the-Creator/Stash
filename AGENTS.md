@@ -5,7 +5,9 @@
 - **Stash** — GTK4 + libadwaita desktop app (Rust, edition 2021): a transient
   drop shelf (a DropOver-like) for Linux. Crate, lib and binary are all named
   `stash`. The repo directory is still `dropover` (old name) — leave it.
-- Not a git repository.
+- Git repo (branch `main`) with remote `origin` =
+  `github.com/Misha-the-Creator/Stash`. It uses the **SHA-256 object format**
+  (the remote does too) — if you ever re-init, use `git init --object-format=sha256`.
 - UI strings, code comments and OpenSpec artifacts are written in **Russian**;
   match that when editing.
 - Primary target is **X11** (global hotkey, window centering, tray). Wayland is
